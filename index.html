@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>免费 AI 工具 - AI 赚钱工具包中文版(月入10万+)</title>
-<meta name="description" content="选 1 个 AI 暴利副业,免费拿到完整提示词。AI 智能体、数字人、公众号、简历、提示词,小白也能用。">
+<title>免费 AI 工具 - AI 赚钱工具包中文版(5 个系统 + AI 向导)</title>
+<meta name="description" content="选 1 个 AI 实战副业,免费拿到完整提示词。AI 聊天机器人、内容生成器、简历优化器、商品上架、虚拟助理,小白也能用。">
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif; line-height: 1.7; color: #1a1a1a; background: #fafafa; }
@@ -97,28 +97,28 @@ async function apiFetch(pathname, options) {
   </div>
 </div>
 <div class="hero">
-<h1>5 个 AI 暴利副业<br>选 1 个免费体验</h1>
-<p>AI 智能体 / 数字人 / 公众号 / 简历 / 提示词。选 1 个,免费拿到完整提示词,直接复制粘贴到 ChatGPT/Claude/文心/通义 用。免费版可试 5 个系统,完整版 6 个系统全套(¥37.5 起)。</p>
+<h1>5 个 AI 实战副业<br>选 1 个免费体验</h1>
+<p>AI 聊天机器人 / 内容生成器 / 简历优化器 / 商品上架 / 虚拟助理。选 1 个,免费拿到完整提示词,直接复制粘贴到 ChatGPT/Claude/文心/通义 用。免费版可试 5 个系统,完整版 5 个系统全套 + AI 向导(¥37.5 起)。</p>
 </div>
 <div class="container">
 <div class="tool-area">
 <h2 style="text-align:center;margin-bottom:8px;">选择系统</h2>
-<p style="text-align:center;color:#6b7280;margin-bottom:20px;font-size:14px;">每个都是中国 #1 #2 风口的真实能赚钱的 AI 副业</p>
+<p style="text-align:center;color:#6b7280;margin-bottom:20px;font-size:14px;">每个都是能直接接单落地的 AI 副业场景</p>
 <div class="system-selector">
   <div class="system-btn active" data-system="agent" onclick="selectSystem('agent', this)">
-    <span class="icon">🤖</span>AI 智能体
+    <span class="icon">🤖</span>AI 聊天机器人
   </div>
-  <div class="system-btn" data-system="digital" onclick="selectSystem('digital', this)">
-    <span class="icon">👤</span>AI 数字人
+  <div class="system-btn" data-system="lister" onclick="selectSystem('lister', this)">
+    <span class="icon">📦</span>AI 商品上架
   </div>
   <div class="system-btn" data-system="wechat" onclick="selectSystem('wechat', this)">
-    <span class="icon">✍️</span>公众号代写
+    <span class="icon">✍️</span>AI 内容生成器
   </div>
   <div class="system-btn" data-system="resume" onclick="selectSystem('resume', this)">
-    <span class="icon">📄</span>简历优化
+    <span class="icon">📄</span>AI 简历优化器
   </div>
-  <div class="system-btn" data-system="prompt" onclick="selectSystem('prompt', this)">
-    <span class="icon">💎</span>提示词包
+  <div class="system-btn" data-system="assistant" onclick="selectSystem('assistant', this)">
+    <span class="icon">📋</span>AI 虚拟助理
   </div>
 </div>
 
@@ -139,7 +139,7 @@ async function apiFetch(pathname, options) {
 
 <div class="form-row" id="lead-capture" style="background:#fff5f8;border:1px solid #ee0979;border-radius:12px;padding:20px;margin:20px 0;">
   <label for="lead-email" style="color:#ee0979;">📬 想拿完整版提示词?先留个邮箱</label>
-  <p style="font-size:13px;color:#4a0e2e;margin:4px 0 12px;">留下邮箱,完整版提示词(6 个系统 / 300+ 提示词)会发到你手上,24 小时内。免费版照常可用,不用注册。</p>
+  <p style="font-size:13px;color:#4a0e2e;margin:4px 0 12px;">留下邮箱,完整版提示词(5 个系统 / 每系统中英双版)会发到你手上,24 小时内。免费版照常可用,不用注册。</p>
   <form id="lead-form" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
     <input type="email" name="email" id="lead-email" required placeholder="your@email.com" style="flex:1;min-width:200px;">
     <button type="submit" class="btn-primary" id="lead-submit" style="width:auto;padding:12px 24px;">发我完整版</button>
@@ -151,7 +151,7 @@ async function apiFetch(pathname, options) {
 
 <div class="upsell" id="upsell">
 <h3>👀 看着不错?</h3>
-<p style="color:#4a0e2e;font-size:14px;">完整版包含 6 个系统的全套资料:300+ 提示词、6 套定价指南、50+ 获客话术、6 套成交流程。开箱即用,1 天上手接单。</p>
+<p style="color:#4a0e2e;font-size:14px;">完整版包含 5 个系统的全套资料:5 套系统提示词(中英双版)、交付模板、质检清单、19 段客户话术、定价与收款指南、5 分钟上手指南。开箱即用,5 分钟选好路径。</p>
 <a href="https://lwy907919-a11y.github.io/ai-money-kit-cn/#pricing">完整版 ¥37.5 起 →</a>
 </div>
 </div>
@@ -163,18 +163,18 @@ function selectSystem(sys, btn) {
   document.querySelectorAll('.system-btn').forEach(b => b.classList.remove('active'));
   btn.classList.add('active');
   const labels = {
-    agent: '你想帮谁搭建 AI 智能体?(行业+规模)',
-    digital: '你帮谁代运营?(商家类型+数量)',
-    wechat: '你帮谁写?(公众号/小红书/知乎)',
-    resume: '你帮谁优化?(求职者类型)',
-    prompt: '你想卖什么提示词包?(主题)'
+    agent: '你想帮谁搭建 AI 聊天机器人?(行业+规模)',
+    lister: '你帮谁批量上架?(店铺类型+SKU 数量)',
+    wechat: '你帮谁写内容?(公众号/小红书/朋友圈)',
+    resume: '你帮谁优化简历?(求职者类型)',
+    assistant: '你想让 AI 助理处理什么?(邮件/日程/纪要)'
   };
   const placeholders = {
     agent: '例:本地餐饮店老板,1-3 家分店,微信有 500+ 客户',
-    digital: '例:美妆品牌天猫店,想做 24h 直播 + 短视频',
+    lister: '例:淘宝女装店,100+ 个 SKU,想批量上架',
     wechat: '例:母婴类公众号,1 万粉,需要日更',
     resume: '例:3-5 年 Java 后端,想转大厂',
-    prompt: '例:小红书爆文 / 短视频脚本 / 朋友圈文案'
+    assistant: '例:外贸公司销售主管,每天几十封邮件,还要排日程和记会议纪要'
   };
   document.getElementById('contextLabel').textContent = labels[sys];
   document.getElementById('context').placeholder = placeholders[sys];
@@ -192,11 +192,11 @@ function generate() {
   upsell.classList.remove('show');
   setTimeout(() => {
     const prompts = {
-      agent: '🤖 AI 智能体搭建师 — 提示词\n\n【你的角色】\n你是一位资深 AI 智能体架构师,曾帮 50+ 商家搭建专属 AI 客服/营销智能体,平均搭建时间 3 小时/个,客户满意度 95%。\n\n【客户信息】\n' + context + '\n\n【服务定价】\n' + product + '\n\n【你的任务】\n基于以上信息,生成 1 份完整的 AI 智能体搭建方案,具体包括:\n\n1. 智能体定位 (3 选 1)\n   - 客服型:自动回复客户咨询,80% 常见问题自动解决\n   - 营销型:朋友圈/群自动发产品,客户标签分类\n   - 资料型:客户上传资料,AI 自动整理、回答\n\n2. 核心功能清单 (5-7 个)\n   - 必有的功能 (按行业给)\n   - 可选的高级功能\n\n3. 训练 prompt (10 条)\n   - 常见问题模板\n   - 行业专业问答\n   - 转人工触发条件\n\n4. 部署方案 (Coze/Dify/微信客服/企业微信)\n   - 工具选型 + 价格对比\n   - 部署步骤 (截图级别)\n\n5. 客户验收清单 (10 项)\n\n【输出格式】\n分 5 个模块,每模块用 --- 分隔。用 Markdown 格式,适合复制到 Notion 给客户看。',
-      digital: '👤 AI 数字人代运营 — 提示词\n\n【你的角色】\n你是一位 AI 数字人代运营专家,曾用必火 AI 数字人 / 硅基智能 / 腾讯智影 等工具给 20+ 品牌做 24h 短视频 + 直播代运营。\n\n【客户信息】\n' + context + '\n\n【服务定价】\n' + product + '\n\n【你的任务】\n生成 1 套完整的 AI 数字人代运营方案,具体包括:\n\n1. 数字人形象设计\n   - 形象选择 (真人 / 卡通 / 拟人)\n   - 声音克隆 (用 30 秒样本)\n   - 行业调性 (美妆/餐饮/教育/医美)\n\n2. 30 天内容日历\n   - 每周 5 条短视频 + 2 场直播\n   - 内容主题 + 脚本 (用 AI 生成)\n   - 发布时间 (算法高峰)\n\n3. 直播话术模板 (开场/促单/收尾)\n   - 开场 5 分钟话术\n   - 中场互动 3 招\n   - 收尾逼单 3 招\n\n4. 工具栈推荐\n   - 形象克隆:必火 / HeyGen / D-ID\n   - 声音克隆:ElevenLabs / 剪映\n   - 视频生成:可灵 / Runway\n   - 直播:OBS + 数字人插件\n\n5. 客户报价方案\n   - 基础版:¥1000/月 (5 短视频)\n   - 进阶版:¥3000/月 (15 短视频 + 1 直播)\n   - 旗舰版:¥8000/月 (无限内容)\n\n【输出格式】\n分模块,带具体 prompt 和工具链接,直接可执行。',
-      wechat: '✍️ AI 公众号/小红书代写 — 提示词\n\n【你的角色】\n你是一位 AI 内容操盘手,用 ChatGPT/Claude 提效 5-10 倍,1 人干 3 个人的活,曾帮 30+ 公众号做出 10w+ 文章。\n\n【客户信息】\n' + context + '\n\n【服务定价】\n' + product + '\n\n【你的任务】\n生成 1 套完整的代写服务方案,具体包括:\n\n1. 客户需求诊断 (3 问)\n   - 你的目标读者是谁?\n   - 你的核心价值主张是什么?\n   - 你希望读者看完做什么?\n\n2. 内容定位\n   - 选题库 (30 个细分主题)\n   - 标题公式 (10 个爆款模板)\n   - 内容结构 (5 种)\n\n3. AI 写作 prompt 模板 (5 个)\n   - 公众号长文 (1500-3000 字)\n   - 小红书图文 (200-500 字 + 9 图描述)\n   - 知乎回答 (800-1500 字)\n   - 视频脚本 (15-60 秒)\n   - 朋友圈文案 (50-100 字)\n\n4. 客户交付清单\n   - 文档 + 配图 + 排版建议\n   - 发布最佳时间\n   - 互动回复话术\n\n5. 客户开发 (从哪里找客户)\n   - 闲鱼 / 淘宝 / 小红书 / 豆瓣\n   - 报价:¥500-2000/篇 (按字数)\n\n【输出格式】\n分 5 个模块,带具体 prompt 示例,直接可用。',
-      resume: '📄 AI 简历优化师 — 提示词\n\n【你的角色】\n你是一位资深 HR + 简历优化师,熟悉大厂简历筛选逻辑。你精通 STAR 法则、关键词优化、量化成果。\n\n【客户信息】\n' + context + '\n\n【求职目标】\n' + product + '\n\n【你的任务】\n生成 1 份专业简历优化建议,具体包括:\n\n1. 个人简介 (120 字内)\n   - 突出 3 个核心优势\n   - 用数据说话\n\n2. 工作经历 (STAR 法则)\n   - 每段经历量化成果\n   - 用动词开头,数字结尾\n\n3. 核心技能关键词 (15-20 个)\n   - 行业通用词 + 岗位专业词 + 工具方法词\n   - ATS 友好\n\n4. 3 段项目亮点\n   - 项目名 + 角色 + 技术 + 结果\n\n5. 3 条面试高频问题 + 建议回答方向\n\n6. ATS 评分\n   - 当前简历预估分\n   - 优化后预估分\n\n【输出格式】\n分模块,Markdown 格式,适合直接复制到 Word 模板。',
-      prompt: '💎 AI 提示词包销售 — 提示词\n\n【你的角色】\n你是一位 AI 提示词工程师 + 销售专家,曾在小红书/闲鱼/淘宝卖提示词包月入 1 万+,单份最高 ¥99。\n\n【目标客户】\n' + context + '\n\n【产品/服务】\n' + product + '\n\n【你的任务】\n生成 1 套完整的提示词包销售方案,具体包括:\n\n1. 选品定位\n   - 5 个高需求主题 (如:小红书爆文 / 朋友圈文案 / 短视频脚本 / 工作周报 / 简历润色)\n   - 每个主题的搜索热度判断\n\n2. 提示词开发 (每主题 20-30 个)\n   - 场景分类\n   - 输入模板\n   - 预期输出示例\n   - 调优建议\n\n3. 包装方案\n   - 9.9 元基础包 (10 个 prompt)\n   - 29.9 元进阶包 (30 个 prompt + 使用指南)\n   - 99 元旗舰包 (100+ prompt + 1v1 答疑)\n\n4. 销售平台\n   - 小红书 (主战场,免费引流)\n   - 闲鱼 (走量,1 单 9.9-99)\n   - 淘宝 (信誉 + 复购)\n   - 微信群 (私域,高客单价)\n\n5. 自动化发货\n   - 网盘链接自动发送\n   - 常见问题自动回复\n   - 好评引导话术\n\n【输出格式】\n分模块,带具体 prompt 和定价模板,直接可执行。'
+      agent: '🤖 AI 聊天机器人搭建师 — 提示词\n\n【你的角色】\n你是一位熟悉本地商家自动回复机器人搭建流程的专家,熟悉 Coze/Dify/微信客服/企业微信的接入、配置与交付流程。\n\n【客户信息】\n' + context + '\n\n【服务定价】\n' + product + '\n\n【你的任务】\n基于以上信息,生成 1 份完整的 AI 聊天机器人搭建方案,具体包括:\n\n1. 机器人定位 (3 选 1)\n   - 客服型:自动回复客户咨询,常见问题直接答,复杂问题转人工\n   - 营销型:朋友圈/群自动发产品,客户标签分类\n   - 资料型:客户上传资料,AI 自动整理、回答\n\n2. 核心功能清单 (5-7 个)\n   - 必有的功能 (按行业给)\n   - 可选的高级功能\n\n3. 训练 prompt (10 条)\n   - 常见问题模板\n   - 行业专业问答\n   - 转人工触发条件\n\n4. 部署方案 (Coze/Dify/微信客服/企业微信)\n   - 工具选型 + 价格对比\n   - 部署步骤 (截图级别)\n\n5. 客户验收清单 (10 项)\n\n【输出格式】\n分 5 个模块,每模块用 --- 分隔。用 Markdown 格式,适合复制到 Notion 给客户看。',
+      lister: '📦 AI 商品上架助手 — 提示词\n\n【你的角色】\n你是一位熟悉电商批量上架流程的商品上架专家,熟悉淘宝/拼多多/小卖铺等平台的标题、卖点、详情页与标签规则,以及重复铺货的处罚红线。\n\n【客户信息】\n' + context + '\n\n【产品/服务】\n' + product + '\n\n【你的任务】\n生成 1 套完整的电商批量上架方案,具体包括:\n\n1. 商品信息盘点\n   - 按类目整理 SKU (品类/规格/材质/适用人群)\n   - 标出还缺哪些字段,需要你补齐\n\n2. 标题生成规则\n   - 平台标题结构 (品牌词 + 品类词 + 核心属性 + 场景词)\n   - 每个类目 5 个标题公式\n   - 禁用词清单 (绝对化用语、他人品牌词)\n\n3. 卖点提炼\n   - 从商品属性里抽 3 条核心卖点\n   - 每条卖点配一句用户场景描述\n\n4. 详情页结构\n   - 详情页 8 个模块的顺序\n   - 每个模块写什么 + 配图建议\n   - 参数表该填哪些字段\n\n5. 标签与分类\n   - 主类目 / 副类目怎么选\n   - 标签词来源 (搜索词/属性词/场景词)\n   - 每个 SKU 建议 5-8 个标签\n\n【输出格式】\n分 5 个模块,每模块用 --- 分隔。用 Markdown 格式,配一张可直接填写的字段表格,适合批量上架时复制粘贴。',
+      wechat: '✍️ AI 内容生成器 — 提示词\n\n【你的角色】\n你是一位熟悉公众号/小红书/知乎/朋友圈内容结构与排版的内容生成专家,擅长把重复写作交给 AI 提效。\n\n【客户信息】\n' + context + '\n\n【服务定价】\n' + product + '\n\n【你的任务】\n生成 1 套完整的内容生成服务方案,具体包括:\n\n1. 客户需求诊断 (3 问)\n   - 你的目标读者是谁?\n   - 你的核心价值主张是什么?\n   - 你希望读者看完做什么?\n\n2. 内容定位\n   - 选题库 (30 个细分主题)\n   - 标题公式 (10 个模板)\n   - 内容结构 (5 种)\n\n3. AI 写作 prompt 模板 (5 个)\n   - 公众号长文 (1500-3000 字)\n   - 小红书图文 (200-500 字 + 9 图描述)\n   - 知乎回答 (800-1500 字)\n   - 视频脚本 (15-60 秒)\n   - 朋友圈文案 (50-100 字)\n\n4. 客户交付清单\n   - 文档 + 配图 + 排版建议\n   - 发布最佳时间\n   - 互动回复话术\n\n5. 客户开发 (从哪里找客户)\n   - 闲鱼 / 淘宝 / 小红书 / 豆瓣\n   - 报价:按字数和内容体量报价\n\n【输出格式】\n分 5 个模块,带具体 prompt 示例,直接可用。',
+      resume: '📄 AI 简历优化器 — 提示词\n\n【你的角色】\n你是一位熟悉大厂简历筛选流程的简历优化顾问,熟悉 STAR 法则、关键词优化、量化成果写法,也知道中英文简历和 ATS 解析分别要注意什么。\n\n【客户信息】\n' + context + '\n\n【求职目标】\n' + product + '\n\n【你的任务】\n生成 1 份专业简历优化建议,具体包括:\n\n1. 个人简介 (120 字内)\n   - 突出 3 个核心优势\n   - 用数据说话\n\n2. 工作经历 (STAR 法则)\n   - 每段经历量化成果\n   - 用动词开头,数字结尾\n\n3. 核心技能关键词 (15-20 个)\n   - 行业通用词 + 岗位专业词 + 工具方法词\n   - ATS 友好\n\n4. 中英文版本对照\n   - 中文简历关键段\n   - 英文简历关键段 (同一段经历的两种写法)\n\n5. 3 段项目亮点\n   - 项目名 + 角色 + 技术 + 结果\n\n6. 3 条面试高频问题 + 建议回答方向\n\n7. ATS 评分\n   - 当前简历预估分\n   - 优化后预估分\n\n【输出格式】\n分模块,Markdown 格式,适合直接复制到 Word 模板。',
+      assistant: '📋 AI 虚拟助理 — 提示词\n\n【你的角色】\n你是一位熟悉日常办公流程的 AI 虚拟助理专家,熟悉邮件分类与起草、日程安排、会议纪要这类事务该怎么处理。\n\n【客户信息】\n' + context + '\n\n【服务定价】\n' + product + '\n\n【你的任务】\n生成 1 套完整的 AI 虚拟助理配置方案,具体包括:\n\n1. 邮件处理\n   - 分类规则 (询价/订单/售后/发票/垃圾邮件)\n   - 每类的判断依据和自动转交对象\n   - 起草模板 (3 封常用回复)\n\n2. 日程安排\n   - 会议邀请的默认时长和缓冲时间\n   - 需要确认的事项 (时间/地点/参与人/议程)\n   - 时间冲突和加班的处理规则\n\n3. 会议纪要\n   - 纪要模板 (结论/待办/负责人/时间点)\n   - 从对话里提取待办的方式\n   - 发出前的核对清单\n\n4. 提醒与跟进\n   - 哪些事情需要提醒 (承诺事项/付款时间/回复期限)\n   - 提醒频率和话术\n\n5. 落地清单\n   - 接入哪些工具 (邮箱/日历/会议工具)\n   - 前 7 天先跑哪几件事\n   - 哪些环节必须人工确认\n\n【输出格式】\n分 5 个模块,每模块用 --- 分隔。用 Markdown 格式,模板部分给可直接复制的格式,适合放进 Notion 给团队用。'
     };
     output.classList.remove('loading');
     output.textContent = prompts[currentSystem];
@@ -279,7 +279,7 @@ function generate() {
 </a>
 <a href="https://paypal.me/hzylw/49" target="_blank" rel="noopener" style="background:#ffc439; color:#003087; padding:14px; border-radius:8px; text-decoration:none; text-align:center; font-weight:700; box-shadow: 0 4px 12px rgba(255,196,57,0.4);">
 <div style="font-size:1.4rem; font-weight:900;">$49</div>
-<div style="font-size:0.85rem; opacity:0.7;">6 系统包</div>
+<div style="font-size:0.85rem; opacity:0.7;">5 系统 + 向导</div>
 </a>
 <a href="https://paypal.me/hzylw/199" target="_blank" rel="noopener" style="background:white; color:#003087; padding:14px; border-radius:8px; text-decoration:none; text-align:center; font-weight:700;">
 <div style="font-size:1.4rem; font-weight:900;">$199</div>
@@ -309,15 +309,15 @@ function generate() {
 </a>
 <a href="https://lwy907919-a11y.github.io/ai-money-kit/" style="background:#2a2a2a; color:white; padding:16px; border-radius:8px; text-decoration:none; display:block;">
 <strong>💰 AI Money Kit</strong>
-<p style="font-size:0.85rem; opacity:0.8; margin-top:6px;">6 turnkey AI business systems. $12-199.</p>
+<p style="font-size:0.85rem; opacity:0.8; margin-top:6px;">5 turnkey AI business systems + an AI guide. $12-199.</p>
 </a>
 <a href="https://lwy907919-a11y.github.io/ai-money-kit-free/" style="background:#2a2a2a; color:white; padding:16px; border-radius:8px; text-decoration:none; display:block;">
 <strong>🆓 AIMK Free Tool</strong>
-<p style="font-size:0.85rem; opacity:0.8; margin-top:6px;">Try 1 of 6 systems. Free, no signup.</p>
+<p style="font-size:0.85rem; opacity:0.8; margin-top:6px;">Try 1 of 5 systems. Free, no signup.</p>
 </a>
 <a href="https://lwy907919-a11y.github.io/ai-money-kit-members/" style="background:#2a2a2a; color:white; padding:16px; border-radius:8px; text-decoration:none; display:block;">
 <strong>🔒 AIMK Members</strong>
-<p style="font-size:0.85rem; opacity:0.8; margin-top:6px;">6 systems FULL + white-label rights.</p>
+<p style="font-size:0.85rem; opacity:0.8; margin-top:6px;">5 systems FULL + AI guide + white-label rights.</p>
 </a>
 <a href="https://lwy907919-a11y.github.io/buy/" style="background:#f5576c; color:white; padding:16px; border-radius:8px; text-decoration:none; display:block; border:2px solid #f5576c;">
 <strong>🛒 Buy (4 Tiers)</strong>
@@ -337,7 +337,7 @@ function generate() {
 </a>
 <a href="https://lwy907919-a11y.github.io/ai-money-kit-cn-free/" style="background:#fff5f8; color:#ee0979; padding:16px; border-radius:8px; text-decoration:none; display:block; border:2px solid #ee0979;">
 <strong>🆓 中文免费工具</strong>
-<p style="font-size:0.85rem; opacity:0.9; margin-top:6px;">提示词免费生成,完整版 6 个系统</p>
+<p style="font-size:0.85rem; opacity:0.9; margin-top:6px;">提示词免费生成,完整版 5 个系统 + AI 向导</p>
 </a>
 <a href="https://lwy907919-a11y.github.io/thanks/" style="background:#10b981; color:white; padding:16px; border-radius:8px; text-decoration:none; display:block; border:2px solid #10b981;">
 <strong>✅ 付款成功页</strong>
