@@ -151,7 +151,7 @@ async function apiFetch(pathname, options) {
 
 <div class="upsell" id="upsell">
 <h3>👀 看着不错?</h3>
-<p style="color:#4a0e2e;font-size:14px;">完整版包含 5 个系统的全套资料:5 套系统提示词(中英双版)、交付模板、质检清单、19 段客户话术、定价与收款指南、5 分钟上手指南。开箱即用,5 分钟选好路径。</p>
+<p style="color:#4a0e2e;font-size:14px;">完整版包含 5 个系统的全套资料:5 套系统提示词(中英双版)、交付模板、质检清单、20+ 条客户话术、定价与收款指南、5 分钟上手指南。开箱即用,5 分钟选好路径。</p>
 <a href="https://lwy907919-a11y.github.io/ai-money-kit-cn/#pricing">完整版 ¥37.5 起 →</a>
 </div>
 </div>
@@ -192,7 +192,7 @@ function generate() {
   upsell.classList.remove('show');
   setTimeout(() => {
     const prompts = {
-      agent: '🤖 AI 聊天机器人搭建师 — 提示词\n\n【你的角色】\n你是一位熟悉本地商家自动回复机器人搭建流程的专家,熟悉 Coze/Dify/微信客服/企业微信的接入、配置与交付流程。\n\n【客户信息】\n' + context + '\n\n【服务定价】\n' + product + '\n\n【你的任务】\n基于以上信息,生成 1 份完整的 AI 聊天机器人搭建方案,具体包括:\n\n1. 机器人定位 (3 选 1)\n   - 客服型:自动回复客户咨询,常见问题直接答,复杂问题转人工\n   - 营销型:朋友圈/群自动发产品,客户标签分类\n   - 资料型:客户上传资料,AI 自动整理、回答\n\n2. 核心功能清单 (5-7 个)\n   - 必有的功能 (按行业给)\n   - 可选的高级功能\n\n3. 训练 prompt (10 条)\n   - 常见问题模板\n   - 行业专业问答\n   - 转人工触发条件\n\n4. 部署方案 (Coze/Dify/微信客服/企业微信)\n   - 工具选型 + 价格对比\n   - 部署步骤 (截图级别)\n\n5. 客户验收清单 (10 项)\n\n【输出格式】\n分 5 个模块,每模块用 --- 分隔。用 Markdown 格式,适合复制到 Notion 给客户看。',
+      agent: '🤖 AI 聊天机器人搭建师 — 提示词\n\n【你的角色】\n你是一名对话机器人搭建顾问，客户是【商家类型】的店主，用微信/WhatsApp/网页做客服。\n\n【客户信息】\n' + context + '\n\n【服务定价】\n' + product + '\n\n【你的任务】\n基于以上信息,生成 1 份完整的 AI 聊天机器人搭建方案,具体包括:\n\n1. 机器人定位 (3 选 1)\n   - 客服型:自动回复客户咨询,常见问题直接答,复杂问题转人工\n   - 营销型:朋友圈/群自动发产品,客户标签分类\n   - 资料型:客户上传资料,AI 自动整理、回答\n\n2. 核心功能清单 (5-7 个)\n   - 必有的功能 (按行业给)\n   - 可选的高级功能\n\n3. 训练 prompt (10 条)\n   - 常见问题模板\n   - 行业专业问答\n   - 转人工触发条件\n\n4. 部署步骤 (按平台分别写: 微信/WhatsApp/网页)\n   - 每步不超过 5 句\n   - 需要客户自己去平台开通的环节单独标出来\n\n5. 客户验收清单 (10 项)\n\n【输出格式】\n分 5 个模块,每模块用 --- 分隔。用 Markdown 格式,适合复制到 Notion 给客户看。',
       lister: '📦 AI 商品上架助手 — 提示词\n\n【你的角色】\n你是一位熟悉电商批量上架流程的商品上架专家,熟悉淘宝/拼多多/小卖铺等平台的标题、卖点、详情页与标签规则,以及重复铺货的处罚红线。\n\n【客户信息】\n' + context + '\n\n【产品/服务】\n' + product + '\n\n【你的任务】\n生成 1 套完整的电商批量上架方案,具体包括:\n\n1. 商品信息盘点\n   - 按类目整理 SKU (品类/规格/材质/适用人群)\n   - 标出还缺哪些字段,需要你补齐\n\n2. 标题生成规则\n   - 平台标题结构 (品牌词 + 品类词 + 核心属性 + 场景词)\n   - 每个类目 5 个标题公式\n   - 禁用词清单 (绝对化用语、他人品牌词)\n\n3. 卖点提炼\n   - 从商品属性里抽 3 条核心卖点\n   - 每条卖点配一句用户场景描述\n\n4. 详情页结构\n   - 详情页 8 个模块的顺序\n   - 每个模块写什么 + 配图建议\n   - 参数表该填哪些字段\n\n5. 标签与分类\n   - 主类目 / 副类目怎么选\n   - 标签词来源 (搜索词/属性词/场景词)\n   - 每个 SKU 建议 5-8 个标签\n\n【输出格式】\n分 5 个模块,每模块用 --- 分隔。用 Markdown 格式,配一张可直接填写的字段表格,适合批量上架时复制粘贴。',
       wechat: '✍️ AI 内容生成器 — 提示词\n\n【你的角色】\n你是一位熟悉公众号/小红书/知乎/朋友圈内容结构与排版的内容生成专家,擅长把重复写作交给 AI 提效。\n\n【客户信息】\n' + context + '\n\n【服务定价】\n' + product + '\n\n【你的任务】\n生成 1 套完整的内容生成服务方案,具体包括:\n\n1. 客户需求诊断 (3 问)\n   - 你的目标读者是谁?\n   - 你的核心价值主张是什么?\n   - 你希望读者看完做什么?\n\n2. 内容定位\n   - 选题库 (30 个细分主题)\n   - 标题公式 (10 个模板)\n   - 内容结构 (5 种)\n\n3. AI 写作 prompt 模板 (5 个)\n   - 公众号长文 (1500-3000 字)\n   - 小红书图文 (200-500 字 + 9 图描述)\n   - 知乎回答 (800-1500 字)\n   - 视频脚本 (15-60 秒)\n   - 朋友圈文案 (50-100 字)\n\n4. 客户交付清单\n   - 文档 + 配图 + 排版建议\n   - 发布最佳时间\n   - 互动回复话术\n\n5. 客户开发 (从哪里找客户)\n   - 闲鱼 / 淘宝 / 小红书 / 豆瓣\n   - 报价:按字数和内容体量报价\n\n【输出格式】\n分 5 个模块,带具体 prompt 示例,直接可用。',
       resume: '📄 AI 简历优化器 — 提示词\n\n【你的角色】\n你是一位熟悉大厂简历筛选流程的简历优化顾问,熟悉 STAR 法则、关键词优化、量化成果写法,也知道中英文简历和 ATS 解析分别要注意什么。\n\n【客户信息】\n' + context + '\n\n【求职目标】\n' + product + '\n\n【你的任务】\n生成 1 份专业简历优化建议,具体包括:\n\n1. 个人简介 (120 字内)\n   - 突出 3 个核心优势\n   - 用数据说话\n\n2. 工作经历 (STAR 法则)\n   - 每段经历量化成果\n   - 用动词开头,数字结尾\n\n3. 核心技能关键词 (15-20 个)\n   - 行业通用词 + 岗位专业词 + 工具方法词\n   - ATS 友好\n\n4. 中英文版本对照\n   - 中文简历关键段\n   - 英文简历关键段 (同一段经历的两种写法)\n\n5. 3 段项目亮点\n   - 项目名 + 角色 + 技术 + 结果\n\n6. 3 条面试高频问题 + 建议回答方向\n\n7. ATS 评分\n   - 当前简历预估分\n   - 优化后预估分\n\n【输出格式】\n分模块,Markdown 格式,适合直接复制到 Word 模板。',
@@ -301,7 +301,7 @@ function generate() {
 <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap:20px; margin-bottom:30px;">
 <a href="https://lwy907919-a11y.github.io/hirepilot/" style="background:#2a2a2a; color:white; padding:16px; border-radius:8px; text-decoration:none; display:block;">
 <strong>🎯 HirePilot</strong>
-<p style="font-size:0.85rem; opacity:0.8; margin-top:6px;">8-step AI interview + ATS score. $9-99.</p>
+<p style="font-size:0.85rem; opacity:0.8; margin-top:6px;">8-step AI interview + ATS score. $9.</p>
 </a>
 <a href="https://lwy907919-a11y.github.io/hirepilot-freescore/" style="background:#2a2a2a; color:white; padding:16px; border-radius:8px; text-decoration:none; display:block;">
 <strong>📊 HirePilot FreeScore</strong>
